@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Sammy 👋
 
-<!--
-**devSammyO/devSammyO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer with a focus on Cybersecurity.
+Passionate about pentesting, digital forensics, and system & network hardening.
 
-Here are some ideas to get you started:
+## 🔐 Cybersecurity
+- Web & network pentesting
+- Digital forensics
+- System & network hardening
+- Platforms: HackTheBox · TryHackMe · PortSwigger
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Development
+- Java · JavaScript · PHP
+- Web project experience
+
+## 🛠️ Tools
+`Nmap` `Burp Suite` `Metasploit` `Wireshark` `Kali Linux`
+
+## 📂 In this profile
+- CTF & lab writeups (Forensics · Pentesting · Hardening)
+- Personal projects
+
+## 📫 Contact
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/sammyodehtorro)
